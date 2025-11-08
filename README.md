@@ -1,7 +1,7 @@
 # Think+ 🎓  
 **AI-Powered Exam Prep Assistant — Built by Devank Gupta**
 
-[🌐 **Live Demo**]()
+[🌐 **Live Demo**](https://thinkpluseducation.vercel.app/)
 
 ---
 
